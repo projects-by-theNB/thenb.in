@@ -88,6 +88,8 @@
   }
 
   function initFooter() {
+    var yr = document.getElementById('nt-year');
+    if (yr) yr.textContent = new Date().getFullYear();
     if (typeof jQuery !== 'undefined') {
       jQuery(window).trigger('scroll');
     }

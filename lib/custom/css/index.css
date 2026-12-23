@@ -3595,3 +3595,26 @@ a.arrow-indicator {
     font-size: 22px;
   }
 }
+
+/* Footer, 2026 refresh: four columns + slim bottom bar */
+#footer.nt-footer { background: #1c2340; padding: 56px 0 0; font-size: 14.5px; color: #cdd5ea; }
+#footer.nt-footer .nt-foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.3fr; gap: 36px 40px; }
+#footer.nt-footer .nt-foot-logo { display: inline-block; background: #fff; border-radius: 12px; padding: 8px 12px; margin-bottom: 16px; }
+#footer.nt-footer .nt-foot-logo img { display: block; height: 32px; width: auto; }
+#footer.nt-footer .nt-foot-brand p { color: #cdd5ea; line-height: 1.6; max-width: 34ch; margin: 0 0 16px; }
+#footer.nt-footer h4 { color: #fff; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; margin: 0 0 14px; padding: 0; }
+#footer.nt-footer ul { list-style: none; margin: 0; padding: 0; }
+#footer.nt-footer li { margin: 0 0 9px; color: #cdd5ea; line-height: 1.45; }
+#footer.nt-footer li i { width: 20px; color: #7fa4ff; }
+#footer.nt-footer a { color: #e8edfa; text-decoration: none; }
+#footer.nt-footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+#footer.nt-footer .social-links { display: flex; gap: 10px; }
+#footer.nt-footer .nt-foot-cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; padding: 11px 20px; border-radius: 999px; background: #ffc83d; color: #17233d; font-weight: 700; font-size: 14px; }
+#footer.nt-footer .nt-foot-cta:hover { background: #ffd866; color: #17233d; text-decoration: none; }
+#footer.nt-footer .nt-foot-cta i { color: #17233d; width: auto; }
+#footer.nt-footer .nt-foot-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; margin-top: 40px; padding: 18px 0 22px; border-top: 1px solid rgba(255,255,255,.14); color: #aab5d3; font-size: 13px; }
+@media (max-width: 991px) { #footer.nt-footer .nt-foot-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 575px) { #footer.nt-footer { padding-top: 40px; } #footer.nt-footer .nt-foot-grid { grid-template-columns: 1fr; gap: 28px; } }
+#footer.nt-footer .nt-foot-logo { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 10px; color: #2f5597; font-weight: 700; font-size: 15px; letter-spacing: .02em; text-transform: uppercase; }
+#footer.nt-footer .nt-foot-logo:hover { text-decoration: none; color: #2f5597; }
+#footer.nt-footer .nt-foot-logo img { height: 34px; width: 34px; object-fit: contain; }
