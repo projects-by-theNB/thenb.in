@@ -32,6 +32,8 @@ body.sm {
 body.sm ::selection { background: var(--brand-soft); color: var(--ink); }
 body.sm * { box-sizing: border-box; }
 body.sm a:not([class]) { color: var(--brand); }
+body.sm .mobile-nav a:not([class]) { color: rgba(255,255,255,.82); }
+body.sm .mobile-nav li.active > a:not([class]), body.sm .mobile-nav a:not([class]):hover { color: #24c1f1; }
 body.sm :focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; border-radius: 6px; }
 
 .sm-wrap { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 24px; }

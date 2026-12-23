@@ -60,7 +60,7 @@ a { text-decoration: none; transition: var(--nt-transition); }
   top: 0;
   left: 0;
   right: 0;
-  z-index: 9999;
+  z-index: 9996; /* below the mobile menu overlay, toggle and drawer */
   background: #fff;
   box-shadow: 0 2px 20px rgba(0,0,0,0.10);
   transition: var(--nt-transition);
@@ -898,6 +898,7 @@ a { text-decoration: none; transition: var(--nt-transition); }
   justify-content: center;
   cursor: pointer;
 }
+.mobile-nav-toggle i { margin: 0; color: #fff; }
 
 /* -------------------------
    Responsive

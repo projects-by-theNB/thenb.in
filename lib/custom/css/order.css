@@ -50,7 +50,7 @@
   padding: 0 20px;
 }
 @media (max-width: 900px) {
-  .nt-order-grid { grid-template-columns: 1fr; gap: 28px; }
+  .nt-order-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }
 
 .nt-order-info h1 {
